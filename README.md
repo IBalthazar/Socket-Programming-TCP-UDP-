@@ -18,3 +18,9 @@ Run server in background using: “./tcpserver &” or “./udpserver &”. This
 
 Run client using: “./tcpclient” or “./udpclient”. This also uses a default port number 1212. If you want to use a different port number you need to specify the host as well and use “./tcpclient [host [port #]]” or “./udpclient [host [port #]]”. If you want to use the default port number but a different host you just use “./tcpclient [host]” or “./udpclient [host]”.
 
+```
+./udpserver &
+
+```
+
+
